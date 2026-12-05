@@ -10,6 +10,7 @@ import { SwipeListView } from 'react-native-swipe-list-view';
 import Svg, { Circle } from 'react-native-svg';
 import moment from 'moment';
 import { i18n } from "../../../../../translations/i18n";
+import { colors } from '../../../../../utils/colors';
 
 export default function SectionList({ id, author, title, description, isRead, date, onItemPress, onItemDelete }) {
   const [listData, setListData] = useState(
@@ -46,7 +47,7 @@ export default function SectionList({ id, author, title, description, isRead, da
       <View style={{ flexDirection: 'row' }}>
         {(!isRead && (
           <Svg height="50%" width="10%" viewBox="0 0 100 100">
-            <Circle cx="50" cy="50" r="12" fill="#24c38b" />
+            <Circle cx="50" cy="50" r="12" fill={colors.primary} />
           </Svg>
         )) || <View style={{ width: "10%" }} />}
         <View style={{ flex: 1 }}>

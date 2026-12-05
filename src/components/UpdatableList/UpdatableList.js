@@ -1,6 +1,7 @@
 import React, { useRef, useState } from "react";
 import { FlatList, View, ActivityIndicator } from "react-native";
 import { styles } from "./UpdatableList.style";
+import { colors } from "../../utils/colors";
 
 const UpdatableList = ({
   data,
@@ -50,7 +51,7 @@ const UpdatableList = ({
 const FooterLoader = ({ loading, onLayout }) => {
   return (
     <View onLayout={onLayout} style={styles.footerLoader}>
-      {loading && <ActivityIndicator size="small" color="#24c38b" />}
+      {loading && <ActivityIndicator size="small" color={colors.primary} />}
     </View>
   );
 };

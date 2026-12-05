@@ -5,6 +5,7 @@ import { Button, Title } from "react-native-paper";
 import { useNavigation } from "@react-navigation/native";
 import ThinkingSVG from "../../../../../assets/think.svg";
 import { i18n } from "../../../../translations/i18n";
+import { colors } from "../../../../utils/colors";
 
 const Content = () => {
   // const { colors } = useTheme();
@@ -38,7 +39,7 @@ const Content = () => {
 
       <View style={customStyles.buttonsView}>
         <Button
-          style={[customStyles.button, { backgroundColor: "#24c38b" }]}
+          style={[customStyles.button, { backgroundColor: colors.primary }]}
           mode="contained"
           onPress={() => {
             navigation.navigate("AuthStack", { screen: "Login" });

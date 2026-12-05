@@ -141,7 +141,7 @@ const PrivateRoutes = () => {
               style={[
                 styles.reloadButton,
                 {
-                  backgroundColor: '#24c38b',
+                  backgroundColor: colors.primary,
                 },
               ]}
               color="white"

@@ -1,4 +1,5 @@
 import { StyleSheet } from "react-native";
+import { colors } from "../../../../utils/colors";
 
 export const styles = StyleSheet.create({
   cardContainer: {
@@ -51,7 +52,7 @@ export const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 4,
-    backgroundColor: "#24c38b",
+    backgroundColor: colors.primary,
     justifyContent: "center",
     alignItems: "center",
   },

@@ -51,6 +51,7 @@ You need to configure the database and API endpoints before running the app.
 
   * **CouchDB URL:** Update the database URL in `src/db/databaseManager.js`.
   * **Web App URL:** Update the API URL in `src/services/API.js`.
+  * **Main color (optional):** Set `PRIMARY_COLOR` in `config.dev/index.js` and `config.prod/index.js` to a hex color, for example `PRIMARY_COLOR: "#0f5c55"`. Buttons, titles, icons and the tab bar use it. Without it the app uses its default green (`#24c38b`). In code, always use `colors.primary` from `src/utils/colors.js`; do not write the color by hand. The cards on the home screen are images in `assets/` and keep their own colors.
 
 -----
 

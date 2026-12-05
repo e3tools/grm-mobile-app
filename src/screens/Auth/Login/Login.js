@@ -114,7 +114,7 @@ function Login()
                         mode="outlined"
                         labelColor="#dedede"
                         style={styles.loginFormTextInput}
-                        left={<TextInput.Icon name="account" color="#24c38b" />}
+                        left={<TextInput.Icon name="account" color={colors.primary} />}
                         onBlur={onBlur}
                         onChangeText={(value) => onChange(value)}
                         value={value}
@@ -147,7 +147,7 @@ function Login()
                           <TextInput.Icon
                             onPress={() => setIsPasswordSecure(!isPasswordSecure)}
                             name={isPasswordSecure ? 'eye-off-outline' : 'eye-outline'}
-                            color="#24c38b"
+                            color={colors.primary}
                           />
                         }
                         value={value}
@@ -189,14 +189,14 @@ function Login()
               {responseError && <Text style={styles.errorText}>{responseError}</Text>}
             </KeyboardAvoidingView>
             {loading ? (
-              <ActivityIndicator size="large" color="#24c38b" />
+              <ActivityIndicator size="large" color={colors.primary} />
             ) : (
               <Button
                 theme={theme}
                 style={[
                   styles.loginButton,
                   {
-                    backgroundColor: errors ? '#24c38b' : '#dedede',
+                    backgroundColor: errors ? colors.primary : '#dedede',
                   },
                 ]}
                 onPress={handleSubmit(onLoginPress)}

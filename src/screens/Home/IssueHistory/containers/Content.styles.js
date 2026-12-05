@@ -41,7 +41,7 @@ export const styles = StyleSheet.create({
     fontWeight: 'bold',
     fontStyle: 'normal',
     letterSpacing: 0,
-    color: '#24c38b',
+    color: colors.primary,
   },
   stepDescription: {
     fontFamily: 'Poppins_700Bold',

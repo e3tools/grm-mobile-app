@@ -1,4 +1,5 @@
 import { StyleSheet } from "react-native";
+import { colors } from "../../../../utils/colors";
 
 export const styles = StyleSheet.create({
   title: {
@@ -89,7 +90,7 @@ export const styles = StyleSheet.create({
     fontWeight: "bold",
     fontStyle: "normal",
     letterSpacing: 0,
-    color: "#24c38b",
+    color: colors.primary,
   },
   stepSubtitle: {
     fontFamily: "Poppins_700Bold",

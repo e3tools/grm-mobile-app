@@ -80,7 +80,7 @@ function Content({ eadl }) {
                 <FontAwesome5
                   name="chevron-circle-right"
                   size={12}
-                  color="#24c38b"
+                  color={colors.primary}
                 />
               </View>
             </View>
