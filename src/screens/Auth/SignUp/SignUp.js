@@ -162,7 +162,7 @@ function SignUp({ route }) {
               style={[
                 styles.loginButton,
                 {
-                  backgroundColor: errors ? '#24c38b' : '#dedede',
+                  backgroundColor: errors ? colors.primary : '#dedede',
                   marginTop: '40%',
                 },
               ]}
@@ -255,7 +255,7 @@ function SignUp({ route }) {
                         theme={{
                           roundness: 10,
                           colors: {
-                            primary: '#24c38b',
+                            primary: colors.primary,
                             placeholder: '#dedede',
                           },
                         }}
@@ -263,7 +263,7 @@ function SignUp({ route }) {
                         label={i18n.t('email')}
                         labelColor="#dedede"
                         style={styles.loginFormTextInput}
-                        left={<TextInput.Icon name="account" color="#24c38b" />}
+                        left={<TextInput.Icon name="account" color={colors.primary} />}
                         onBlur={onBlur}
                         onChangeText={(value) => onChange(value)}
                         value={value}
@@ -290,7 +290,7 @@ function SignUp({ route }) {
                         theme={{
                           roundness: 10,
                           colors: {
-                            primary: '#24c38b',
+                            primary: colors.primary,
                             placeholder: '#dedede',
                           },
                         }}
@@ -302,7 +302,7 @@ function SignUp({ route }) {
                           <TextInput.Icon
                             onPress={() => setIsPasswordSecure(!isPasswordSecure)}
                             name={isPasswordSecure ? 'eye-off-outline' : 'eye-outline'}
-                            color="#24c38b"
+                            color={colors.primary}
                           />
                         }
                         value={value}
@@ -345,7 +345,7 @@ function SignUp({ route }) {
                 style={[
                   styles.loginButton,
                   {
-                    backgroundColor: errors ? '#24c38b' : '#dedede',
+                    backgroundColor: errors ? colors.primary : '#dedede',
                     marginTop: '40%',
                   },
                 ]}

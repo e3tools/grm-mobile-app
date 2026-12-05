@@ -46,7 +46,7 @@ const iconConfig = {
 
 const customHeaderOptions = (label) => ({
   headerBackTitle: () => null,
-  headerTintColor: '#00bc82',
+  headerTintColor: colors.primary,
   headerTitle: () => { return (<View>
           <View>
             <Text>{label}</Text>

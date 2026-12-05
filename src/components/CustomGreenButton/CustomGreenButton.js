@@ -1,6 +1,7 @@
 import React from "react";
 import { TouchableOpacity } from "react-native";
 import { Text } from "react-native-paper";
+import { colors } from "../../utils/colors";
 
 const CustomGreenButton = ({ children, buttonStyle, textStyle, onPress }) => {
   return (
@@ -11,7 +12,7 @@ const CustomGreenButton = ({ children, buttonStyle, textStyle, onPress }) => {
           width: 73,
           height: 16,
           borderRadius: 18,
-          backgroundColor: "#24c38b",
+          backgroundColor: colors.primary,
           justifyContent: "center",
           alignItems: "center",
         },

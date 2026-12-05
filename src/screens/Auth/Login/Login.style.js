@@ -1,4 +1,5 @@
 import { Dimensions } from 'react-native';
+import { colors } from '../../../utils/colors';
 
 const { width  } = Dimensions.get("screen");
 
@@ -50,7 +51,7 @@ export default {
     fontStyle: "normal",
     letterSpacing: 0,
     textAlign: "left",
-    color: "#24c38b",
+    color: colors.primary,
   },
   hintContainer: {
     alignItems: "center",

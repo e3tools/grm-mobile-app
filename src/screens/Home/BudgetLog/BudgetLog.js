@@ -3,6 +3,7 @@ import { SafeAreaView, FlatList, Text, View } from "react-native";
 import { styles } from "../Notifications/components/NotificationItem/NotificationItem.style";
 import Svg, { Circle } from "react-native-svg";
 import { Divider } from "react-native-paper";
+import { colors } from "../../../utils/colors";
 
 const BudgetLog = ({ route }) => {
   const { project } = route?.params;
@@ -12,7 +13,7 @@ const BudgetLog = ({ route }) => {
         <View style={styles.itemContainer}>
           {(true && (
             <Svg height="50%" width="10%" viewBox="0 0 100 100">
-              <Circle cx="50" cy="50" r="12" fill="#24c38b" />
+              <Circle cx="50" cy="50" r="12" fill={colors.primary} />
             </Svg>
           )) || <View style={{ width: "10%" }} />}
           <View style={{ flex: 1 }}>

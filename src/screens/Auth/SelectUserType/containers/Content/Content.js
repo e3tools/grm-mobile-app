@@ -3,6 +3,7 @@ import { View, StyleSheet } from "react-native";
 import { Button, Title } from "react-native-paper";
 import { useNavigation } from "@react-navigation/native";
 import UserTypeSelector from "../../components/UserTypeSelector";
+import { colors } from "../../../../../utils/colors";
 
 const Content = () => {
   const navigation = useNavigation();
@@ -32,7 +33,7 @@ const Content = () => {
       </View>
       <Button
         style={{
-          backgroundColor: !userType ? "lightgray" : "#24c38b",
+          backgroundColor: !userType ? "lightgray" : colors.primary,
           borderRadius: 10,
         }}
         mode="contained"
